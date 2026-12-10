@@ -6,12 +6,12 @@
     "@react-buddy/ide-toolbox": "^2.5.0",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
-    "@testing-library/user-event": "^14.6.13",
-    "antd": "^6.7.2",
+    "@testing-library/user-event": "^14.6.14",
+    "antd": "^6.7.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-swipeable-views": "^0.14.2",
-    "recharts": "^3.11.2",
+    "recharts": "^3.11.3",
     "web-vitals": "^6.2.3"
   },
   "scripts": {
@@ -51,7 +51,7 @@
     ]
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "^6.3.0",
-    "vite": "^8.4.0"
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.1"
   }
 }
